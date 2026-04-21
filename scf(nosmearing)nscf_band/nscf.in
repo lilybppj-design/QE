@@ -1,0 +1,72 @@
+&CONTROL
+
+  calculation =  'nscf'
+  restart_mode=  'from_scratch'
+  title = 'MOS2'
+  prefix = 'opt'
+
+  wf_collect = .false.                        !Used when you do not   need to save wave functions to save disk space and computation time.
+
+  max_seconds   =  1.72800e+05             !计算的最大时间
+  nstep         = 200                      !总步数限制
+
+  outdir        = './'                   !current working directory
+  pseudo_dir    = './'                     !伪势文件目录
+  wfcdir        = './'
+  etot_conv_thr = 1.0D-6
+  forc_conv_thr = 1.0D-3
+  
+
+  tstress = .true.
+  tprnfor = .true.
+
+/
+&SYSTEM
+  ecutrho     =  320               !这两个设置电荷密度和波函数截断能！while do bands calc, better to set ecutrho=8*wcutwfc
+  ecutwfc     =  40                
+  ibrav       = 0                         !晶格类型，4表示体心四方晶格
+  nat         = 3                          !原子数
+  ntyp        = 2                          !原子类型数
+  occupations = "tetrahedra"                 !电子占据方式
+  !smearing    = "gaussian"                 !展宽类型
+  !degauss     =  0.01               !费米能级展宽
+  nbnd        =  17                      !num of bands, >=num of VB|ELECTONS/2
+/
+&ELECTRONS
+   startingwfc = 'file'
+   startingpot = 'file'
+   conv_thr        =  1.00000e-06          !电子结构的收敛阈值
+   electron_maxstep =  150                   !电子迭代的最大步数
+   !startingpot      = 'atomic'              !这两个是初始势和波函数设置
+   !startingwfc      = 'atomic+random'
+   diagonalization = 'david'
+   mixing_mode='plain'
+   mixing_beta=0.7
+/
+&IONS                                        !这里通常设置离子弛豫的参数
+ !ion_dynamics = 'bfgs'
+ !pot_extrapolation = 'second_order'
+ !wfc_extrapolation = 'second_order'
+/
+&CELL                                        !这里通常设置晶格常数的优化参数
+/
+  !cell_dynamics = 'bfgs'
+  !cell_dofree  =  'shape'
+
+ATOMIC_SPECIES                               !指定了原子类型和对应的伪势文件。
+Mo   42.00    Mo_ONCV_PBE-1.2.upf
+S    16.0     S_ONCV_PBE-1.2.upf
+
+K_POINTS { automatic }
+  6  6   1   0.000000   0.000000   0.000000
+
+CELL_PARAMETERS (angstrom)
+   3.184244949  -0.000005599   0.000001140
+  -1.592127324   2.757633613  -0.000001569
+   0.000007141  -0.000007225  19.983621646
+
+ATOMIC_POSITIONS (angstrom)
+Mo              -0.0006286685        1.8376736632        3.7167184051
+S                1.5914765368        0.9184726558        5.2820486910
+S                1.5914773806        0.9184713253        2.1513468466
+

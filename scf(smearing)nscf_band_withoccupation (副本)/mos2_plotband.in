@@ -1,0 +1,6 @@
+mos2.bands.dat
+-5 4.5     !search in some outputfile of scf or etc. to get a range
+mos2.bands.xmgr            !name of the output file, shall be opened with a specific software
+mos2.bands.ps              !name of the output file, could be directly opened in ubuntu
+-0.1267                    !Fermi energy
+1.0 -0.1267                !dispaly scale; energy 0 point shift

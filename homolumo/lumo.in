@@ -1,0 +1,12 @@
+&INPUTPP
+prefix='opt'
+filplot='lumo'
+plot_num=7
+kpoint(1)=13
+kband(1)=14
+/
+&PLOT
+iflag=3
+output_format=5
+fileout='lumo.xsf'
+/

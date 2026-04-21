@@ -1,0 +1,10 @@
+&DOS
+prefix='opt'
+bz_sum='smearing'
+ngauss=0        !method
+degauss=0.01    !broading
+!Emin    
+!Emax
+DeltaE= 0.01    !eV
+fildos='tdos.dat'
+/

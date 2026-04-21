@@ -1,0 +1,57 @@
+
+     Program POST-PROC v.7.4.1 starts on 10May2025 at 18:26:56 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     4 processors
+
+     MPI processes distributed on     1 nodes
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     23640 MiB available memory on the printing compute node when the environment starts
+ 
+
+     Reading xml data from directory:
+
+     ./opt.save/
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+ 
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         156      99     34                19740    10079    1989
+     Max         157     100     35                19753    10088    1995
+     Sum         625     397    139                78983    40329    7967
+ 
+     Using Slab Decomposition
+ 
+
+     Calling punch_plot, plot_num =   7
+
+     Plotting k_point =  13  band = 14
+     Writing data to file  lumo
+     Reading data from file  lumo
+
+     Writing data to be plotted to file lumo.xsf
+     Plot Type: 3D                     Output format: XCrySDen     
+ 
+     POST-PROC    :      0.49s CPU      0.58s WALL
+
+ 
+   This run was terminated on:  18:26:56  10May2025            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

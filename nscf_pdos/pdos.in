@@ -1,0 +1,11 @@
+&PROJWFC
+prefix='opt'
+!bz_sum='smearing'
+ngauss=0        !method
+degauss=0.01    !broading
+!Emin    
+!Emax
+DeltaE= 0.01    !eV
+filproj='proj.dat' 
+filpdos='pdos.dat'
+/

@@ -1,0 +1,67 @@
+&CONTROL
+
+  calculation =  'vc-relax'
+  restart_mode=  'from_scratch'
+  title = 'MOS2'
+  prefix = 'opt'
+
+  wf_collect = .false.                        !Used when you do not   need to save wave functions to save disk space and computation time.
+
+  max_seconds   =  1.72800e+05             !计算的最大时间
+  nstep         = 200                      !总步数限制
+
+  outdir        = './'                   !current working directory
+  pseudo_dir    = './'                     !伪势文件目录
+  wfcdir        = './'
+  etot_conv_thr = 1.0D-6
+  forc_conv_thr = 1.0D-3
+
+  tstress = .true.
+  tprnfor = .true.
+
+/
+&SYSTEM
+  ecutrho     =  250               !这两个设置电荷密度和波函数截断能
+  ecutwfc     =  40
+  ibrav       = 0                         !晶格类型，4表示体心四方晶格
+  nat         = 3                          !原子数
+  ntyp        = 2                          !原子类型数
+  occupations = "smearing"                 !电子占据方式
+  smearing    = "gaussian"                 !展宽类型
+  degauss     =  0.01               !费米能级展宽
+/
+&ELECTRONS
+   conv_thr         =  1.00000e-06          !电子结构的收敛阈值
+   electron_maxstep =  150                   !电子迭代的最大步数
+   startingpot      = 'atomic'              !这两个是初始势和波函数设置
+   startingwfc      = 'atomic+random'
+   diagonalization = 'david'
+   mixing_mode='plain'
+   mixing_beta=0.7
+/
+&IONS                                        !这里通常设置离子弛豫的参数
+ ion_dynamics = 'bfgs'
+ pot_extrapolation = 'second_order'
+ wfc_extrapolation = 'second_order'
+/
+&CELL                                        !这里通常设置晶格常数的优化参数
+/
+  cell_dynamics = 'bfgs'
+  cell_dofree  =  'shape'
+
+ATOMIC_SPECIES                               !指定了原子类型和对应的伪势文件。
+Mo   42.00    Mo_ONCV_PBE-1.2.upf
+S    16.0     S_ONCV_PBE-1.2.upf
+
+K_POINTS { automatic }
+  6  6   1   1   1   1
+
+CELL_PARAMETERS (angstrom)
+  3.192237854000  0.000000000000  0.000000000000
+ -1.596118927000  2.764559076500  0.000000000000
+  0.000000000000  0.000000000000 20.000000000000
+ 
+ATOMIC_POSITIONS (angstrom)
+ Mo  0.000000000000  1.841929697000  3.719750881000
+  S  1.595157909000  0.920964848000  5.284635273000
+  S  1.595157909000  0.920964848000  2.154866490000

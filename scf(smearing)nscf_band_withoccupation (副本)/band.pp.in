@@ -1,0 +1,5 @@
+&bands
+outdir='./'
+prefix='opt'
+filband='mos2.bands.dat'
+/

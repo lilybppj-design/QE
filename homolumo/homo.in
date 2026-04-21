@@ -1,0 +1,12 @@
+&INPUTPP
+prefix='opt'
+filplot='homo'
+plot_num=7
+kpoint(1)=1
+kband(1)=13
+/
+&PLOT
+iflag=3
+output_format=5
+fileout='homo.xsf'
+/

@@ -1,0 +1,134 @@
+%! PS-Adobe-1.0
+ /localdict 100 dict def
+ localdict begin
+ % delete next line for insertion in a LaTeX file
+  0 0 moveto
+ gsave
+ /nm  {newpath moveto} def
+ /riga {newpath moveto lineto stroke} def
+ /banda {3 1 roll moveto {lineto} repeat stroke} def
+ /dot {newpath  1 0 360 arc fill} def
+ /Times-Roman findfont 12 scalefont setfont
+ currentpoint translate
+ % Landscape: uncomment next line
+  90 rotate 0 21 neg 28.451 mul translate 1.5 1.5 scale
+ % Landscape:   comment next line
+ % 1.2 1.2 scale
+  56.906   56.906  translate
+ 0 setgray 0.5 setlinewidth
+   0.000   26.156  moveto -5 0 rlineto stroke
+ -30.000   26.156  moveto ( -4.0) show
+   0.000   56.106  moveto -5 0 rlineto stroke
+ -30.000   56.106  moveto ( -3.0) show
+   0.000   86.057  moveto -5 0 rlineto stroke
+ -30.000   86.057  moveto ( -2.0) show
+   0.000  116.007  moveto -5 0 rlineto stroke
+ -30.000  116.007  moveto ( -1.0) show
+   0.000  145.958  moveto -5 0 rlineto stroke
+ -30.000  145.958  moveto (  0.0) show
+   0.000  175.908  moveto -5 0 rlineto stroke
+ -30.000  175.908  moveto (  1.0) show
+   0.000  205.859  moveto -5 0 rlineto stroke
+ -30.000  205.859  moveto (  2.0) show
+   0.000  235.809  moveto -5 0 rlineto stroke
+ -30.000  235.809  moveto (  3.0) show
+   0.000  265.760  moveto -5 0 rlineto stroke
+ -30.000  265.760  moveto (  4.0) show
+[2 4] 0 setdash newpath    0.000  145.958  moveto 
+ 426.795  145.958  lineto stroke [] 0 setdash
+ 1 setlinewidth
+   0.000    0.000    0.000  284.530  426.795  284.530  426.795    0.000
+ newpath moveto lineto lineto lineto closepath clip stroke
+ 0.5 setlinewidth
+   0.000    0.000    0.000  284.530  riga
+   0.000   42.590  dot
+   0.000   42.590  dot
+   0.000   67.359  dot
+   0.000   75.775  dot
+   0.000   75.775  dot
+   0.000  120.311  dot
+   0.000  203.394  dot
+   0.000  203.424  dot
+   0.000  210.283  dot
+   0.000  210.313  dot
+  66.934    0.000   66.934  284.530  riga
+  66.934  -26.297  dot
+  66.934   12.729  dot
+  66.934   23.990  dot
+  66.934   33.724  dot
+  66.934   71.492  dot
+  66.934  104.977  dot
+  66.934  185.394  dot
+  66.934  204.502  dot
+  66.934  213.577  dot
+  66.934  257.395  dot
+ 116.824    0.000  116.824  284.530  riga
+ 116.824  -18.569  dot
+ 116.824    5.181  dot
+ 116.824   25.039  dot
+ 116.824   62.956  dot
+ 116.824   71.342  dot
+ 116.824  101.802  dot
+ 116.824  186.742  dot
+ 116.824  198.542  dot
+ 116.824  222.952  dot
+ 116.824  249.608  dot
+ 179.930    0.000  179.930  284.530  riga
+ 179.930   42.590  dot
+ 179.930   42.590  dot
+ 179.930   67.359  dot
+ 179.930   75.775  dot
+ 179.930   75.775  dot
+ 179.930  120.311  dot
+ 179.930  203.394  dot
+ 179.930  203.424  dot
+ 179.930  210.283  dot
+ 179.930  210.313  dot
+ 246.865    0.000  246.865  284.530  riga
+ 246.865   42.590  dot
+ 246.865   42.590  dot
+ 246.865   67.359  dot
+ 246.865   75.775  dot
+ 246.865   75.775  dot
+ 246.865  120.311  dot
+ 246.865  203.394  dot
+ 246.865  203.424  dot
+ 246.865  210.283  dot
+ 246.865  210.313  dot
+ 313.799    0.000  313.799  284.530  riga
+ 313.799  -26.297  dot
+ 313.799   12.729  dot
+ 313.799   23.990  dot
+ 313.799   33.724  dot
+ 313.799   71.492  dot
+ 313.799  104.977  dot
+ 313.799  185.394  dot
+ 313.799  204.502  dot
+ 313.799  213.577  dot
+ 313.799  257.395  dot
+ 363.689    0.000  363.689  284.530  riga
+ 363.689  -18.569  dot
+ 363.689    5.181  dot
+ 363.689   25.039  dot
+ 363.689   62.956  dot
+ 363.689   71.342  dot
+ 363.689  101.802  dot
+ 363.689  186.742  dot
+ 363.689  198.542  dot
+ 363.689  222.952  dot
+ 363.689  249.608  dot
+ 426.795    0.000  426.795  284.530  riga
+ 426.795   42.590  dot
+ 426.795   42.590  dot
+ 426.795   67.359  dot
+ 426.795   75.775  dot
+ 426.795   75.775  dot
+ 426.795  120.311  dot
+ 426.795  203.394  dot
+ 426.795  203.424  dot
+ 426.795  210.283  dot
+ 426.795  210.313  dot
+ grestore
+ % delete next lines for insertion in a tex file
+%%Page
+ showpage
